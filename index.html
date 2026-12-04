@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>历史闯关站 · 初中历史六册</title>
+<meta name="description" content="人教版初中历史七至九年级六册：图谱、时间线、单元详解、考点速记，一屏一册，随时切换。">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="bg-orbs" aria-hidden="true"><span></span><span></span><span></span></div>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a href="#" class="brand" id="brand">
+      <span class="brand-mark">史</span>
+      <span class="brand-text"><strong>历史闯关站</strong><small>人教版 · 初中六册</small></span>
+    </a>
+    <div class="topbar-actions">
+      <button class="btn btn-ghost" id="btnRandom" type="button">🎲 抽背</button>
+      <button class="btn btn-ghost" id="btnPrint" type="button">🖨️ 打印</button>
+    </div>
+  </div>
+  <nav class="grade-nav" id="gradeNav" aria-label="分册导航"></nav>
+  <nav class="sub-nav" id="subNav" aria-label="模块导航"></nav>
+</header>
+
+<main id="app"></main>
+
+<footer class="site-footer">
+  <span>历史是一条有因果的长线，不是一堆年份。</span>
+  <span class="foot-dim">内容依据人教版（部编）教材整理 · 进度存在本机</span>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="modal" id="quizModal" hidden>
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-card" role="dialog" aria-modal="true">
+    <span class="modal-badge" id="quizBadge"></span>
+    <p class="modal-q" id="quizQ"></p>
+    <p class="modal-a" id="quizA" hidden></p>
+    <div class="modal-actions">
+      <button class="btn btn-primary" id="quizShow" type="button">看答案</button>
+      <button class="btn btn-ghost" id="quizNext" type="button">换一个</button>
+      <button class="btn btn-ghost" type="button" data-close>收起</button>
+    </div>
+  </div>
+</div>
+
+<script src="data-g7a.js"></script>
+<script src="data-g7b.js"></script>
+<script src="data-g8a.js"></script>
+<script src="data-g8b.js"></script>
+<script src="data-g9a.js"></script>
+<script src="data-g9b.js"></script>
+<script src="diagrams.js"></script>
+<script src="illustrations.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
